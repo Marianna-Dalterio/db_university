@@ -11,19 +11,45 @@ Modellizzare la struttura di un database per memorizzare tutti i dati riguardant
 Pensiamo a quali entità (tabelle) creare per il nostro database e cerchiamo poi di stabilirne le relazioni. Infine, andiamo a definire le colonne e i tipi di dato di ogni tabella.
 
 ## Table: students 
+id: PK AUTO INCREMENT NOTNULL UNIQUE INT UNSIGNED 
+name
+surname
+identification_number 
 ## Table: departments
+id: PK 
+department
+
 ## Table: Degree courses
+id: PK 
+degree_courses
+
 ## Table: classes 
+id: PK 
+class
+
 ## Table: professors
+id: PK 
+name
+surname
+identification_number 
+
 ## Table: exam sessions
+id: PK 
+date_1
+date_2
+date_3
+
 ## Table: marks 
+id: PK 
+mark
+
 
 RELATIONS:
 departments ONE TO MANY degree courses
 Degree courses ONE TO MANY classes 
 Classes MANY TO MANY  professors (1 corso da più insegnanti MA ANCHE 1 insegnante più corsi)
 classes MANY TO MANY  exam sessions (x 1 esame più date MA ANCHE x 1 data più esami)
-students ONE TO MANY  degree courses 
+students ONE TO ONE degree courses 
 tabella ponte Marks che prende id_studente e id_data_esame 
 
 
