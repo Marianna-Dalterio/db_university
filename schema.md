@@ -12,36 +12,36 @@ Pensiamo a quali entità (tabelle) creare per il nostro database e cerchiamo poi
 
 ## Table: students 
 id: PK AUTO INCREMENT NOTNULL UNIQUE INT UNSIGNED 
-name
-surname
-identification_number 
+name: VARCHAR (20) NOTNULL
+surname:VARCHAR (20) NOTNULL
+identification_number: CHAR(8) NULL
 ## Table: departments
 id: PK 
-department
+department: VARCHAR(80)
 
 ## Table: Degree courses
-id: PK 
-degree_courses
+id: PK AUTO INCREMENT NOTNULL UNIQUE INT UNSIGNED
+degree_courses: VARCHAR (80)
 
 ## Table: classes 
 id: PK 
-class
+class: VARCHAR (80)
 
 ## Table: professors
 id: PK 
-name
-surname
-identification_number 
+name: VARCHAR (20) NOTNULL
+surname: VARCHAR (20) NOTNULL
+identification_number: CHAR(8) NULL
 
 ## Table: exam sessions
 id: PK 
-date_1
-date_2
-date_3
+date_1: DATE
+date_2:DATE
+date_3:DATE
 
 ## Table: marks 
 id: PK 
-mark
+mark: TINYINT 
 
 
 RELATIONS:
